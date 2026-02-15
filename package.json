@@ -1,0 +1,21 @@
+{
+  "name": "agent",
+  "module": "index.js",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.1.24",
+    "@langchain/groq": "^1.1.0",
+    "@langchain/langgraph": "^1.1.4",
+    "@langchain/tavily": "^1.2.0",
+    "compression": "^1.8.1",
+    "cors": "^2.8.6",
+    "express-rate-limit": "^8.2.1"
+  }
+}
